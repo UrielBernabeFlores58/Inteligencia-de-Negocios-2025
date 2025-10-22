@@ -35,3 +35,4 @@ Herramientas a Utilizar
 - Store Procedures para Bakups
 
 ![Inteligencia de Negocios](./IMG/cover.jpg)
+
